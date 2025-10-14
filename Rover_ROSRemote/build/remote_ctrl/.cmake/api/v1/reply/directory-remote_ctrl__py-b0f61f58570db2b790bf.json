@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "remote_ctrl__py",
+		"source" : "/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl/remote_ctrl__py"
+	}
+}

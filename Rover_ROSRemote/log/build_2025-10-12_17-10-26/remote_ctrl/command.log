@@ -1,0 +1,2 @@
+Invoking command in '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/manus/Rover/Rover_ROSRemote/build/remote_ctrl -- -j4 -l4
+Invoked command in '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/manus/Rover/Rover_ROSRemote/build/remote_ctrl -- -j4 -l4

@@ -1,0 +1,421 @@
+[0.000000] (-) TimerEvent: {}
+[0.000315] (remote_ctrl) JobQueued: {'identifier': 'remote_ctrl', 'dependencies': OrderedDict()}
+[0.000384] (remote_ctrl) JobStarted: {'identifier': 'remote_ctrl'}
+[0.025187] (remote_ctrl) JobProgress: {'identifier': 'remote_ctrl', 'progress': 'cmake'}
+[0.028821] (remote_ctrl) JobProgress: {'identifier': 'remote_ctrl', 'progress': 'build'}
+[0.028939] (remote_ctrl) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl', '--', '-j4', '-l4'], 'cwd': '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'manus'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/manus'), ('OLDPWD', '/home/manus/Rover'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '7479'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/manus/Rover/Rover_ROSRemote/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'manus'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'manus'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ManusUbuntu:@/tmp/.ICE-unix/7455,unix/ManusUbuntu:/tmp/.ICE-unix/7455'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/bf53dd94_824a_4b06_9197_93f8648d4e64'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WNM3D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.1168'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl:/opt/ros/humble')]), 'shell': False}
+[0.098457] (-) TimerEvent: {}
+[0.100059] (remote_ctrl) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.199224] (-) TimerEvent: {}
+[0.300826] (-) TimerEvent: {}
+[0.406612] (-) TimerEvent: {}
+[0.509083] (-) TimerEvent: {}
+[0.531786] (remote_ctrl) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.535009] (remote_ctrl) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.543197] (remote_ctrl) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.598195] (remote_ctrl) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.609405] (-) TimerEvent: {}
+[0.648576] (remote_ctrl) StdoutLine: {'line': b'-- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.709518] (-) TimerEvent: {}
+[0.718747] (remote_ctrl) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.720992] (remote_ctrl) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.809754] (-) TimerEvent: {}
+[0.910166] (-) TimerEvent: {}
+[0.915853] (remote_ctrl) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.010354] (-) TimerEvent: {}
+[1.017078] (remote_ctrl) StdoutLine: {'line': b'-- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.073781] (remote_ctrl) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.110540] (-) TimerEvent: {}
+[1.210945] (-) TimerEvent: {}
+[1.311346] (-) TimerEvent: {}
+[1.411898] (-) TimerEvent: {}
+[1.512577] (-) TimerEvent: {}
+[1.552348] (remote_ctrl) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.612805] (-) TimerEvent: {}
+[1.713485] (-) TimerEvent: {}
+[1.814212] (-) TimerEvent: {}
+[1.900829] (remote_ctrl) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.914308] (-) TimerEvent: {}
+[2.014678] (-) TimerEvent: {}
+[2.115027] (-) TimerEvent: {}
+[2.215330] (-) TimerEvent: {}
+[2.315689] (-) TimerEvent: {}
+[2.401603] (remote_ctrl) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.415819] (-) TimerEvent: {}
+[2.458834] (remote_ctrl) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[2.516424] (-) TimerEvent: {}
+[2.556767] (remote_ctrl) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.557120] (remote_ctrl) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[2.557371] (remote_ctrl) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[2.616511] (-) TimerEvent: {}
+[2.621317] (remote_ctrl) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.624372] (remote_ctrl) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[2.624704] (remote_ctrl) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.624946] (remote_ctrl) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[2.628038] (remote_ctrl) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.629192] (remote_ctrl) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[2.632619] (remote_ctrl) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.632925] (remote_ctrl) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.635354] (remote_ctrl) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.649822] (remote_ctrl) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.718191] (-) TimerEvent: {}
+[2.772084] (remote_ctrl) StdoutLine: {'line': b'-- Generating done\n'}
+[2.816219] (remote_ctrl) StdoutLine: {'line': b'-- Build files have been written to: /home/manus/Rover/Rover_ROSRemote/build/remote_ctrl\n'}
+[2.818684] (-) TimerEvent: {}
+[2.911489] (remote_ctrl) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target remote_ctrl__rosidl_generator_c\x1b[0m\n'}
+[2.918922] (-) TimerEvent: {}
+[2.947182] (remote_ctrl) StdoutLine: {'line': b'[  9%] Built target remote_ctrl__rosidl_generator_c\n'}
+[2.947983] (remote_ctrl) StdoutLine: {'line': b'[ 12%] Built target remote_ctrl__cpp\n'}
+[2.971446] (remote_ctrl) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_copy_remote_ctrl\n'}
+[2.978183] (remote_ctrl) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target remote_ctrl__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[2.990425] (remote_ctrl) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target remote_ctrl__rosidl_typesupport_c\x1b[0m\n'}
+[2.997087] (remote_ctrl) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target remote_ctrl__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[3.007240] (remote_ctrl) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target remote_ctrl__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[3.019756] (-) TimerEvent: {}
+[3.034404] (remote_ctrl) StdoutLine: {'line': b'[ 21%] Built target remote_ctrl__rosidl_typesupport_introspection_c\n'}
+[3.062844] (remote_ctrl) StdoutLine: {'line': b'[ 30%] Built target remote_ctrl__rosidl_typesupport_c\n'}
+[3.075511] (remote_ctrl) StdoutLine: {'line': b'[ 39%] Built target remote_ctrl__rosidl_typesupport_fastrtps_cpp\n'}
+[3.075773] (remote_ctrl) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target remote_ctrl__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[3.105345] (remote_ctrl) StdoutLine: {'line': b'[ 48%] Built target remote_ctrl__rosidl_typesupport_fastrtps_c\n'}
+[3.121334] (-) TimerEvent: {}
+[3.125817] (remote_ctrl) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target remote_ctrl__rosidl_typesupport_cpp\x1b[0m\n'}
+[3.154988] (remote_ctrl) StdoutLine: {'line': b'[ 57%] Built target remote_ctrl__rosidl_typesupport_introspection_cpp\n'}
+[3.213035] (remote_ctrl) StdoutLine: {'line': b'[ 66%] Built target remote_ctrl__rosidl_typesupport_cpp\n'}
+[3.222193] (-) TimerEvent: {}
+[3.310556] (remote_ctrl) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target joy_to_rover_node\x1b[0m\n'}
+[3.324482] (-) TimerEvent: {}
+[3.327551] (remote_ctrl) StdoutLine: {'line': b'[ 66%] Built target remote_ctrl\n'}
+[3.414717] (remote_ctrl) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/joy_to_rover_node.dir/src/joy_to_rover_node.cpp.o\x1b[0m\n'}
+[3.425347] (-) TimerEvent: {}
+[3.460909] (remote_ctrl) StdoutLine: {'line': b'[ 72%] Built target remote_ctrl__py\n'}
+[3.512178] (remote_ctrl) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target remote_ctrl__rosidl_generator_py\x1b[0m\n'}
+[3.526498] (-) TimerEvent: {}
+[3.582877] (remote_ctrl) StdoutLine: {'line': b'[ 78%] Built target remote_ctrl__rosidl_generator_py\n'}
+[3.628423] (-) TimerEvent: {}
+[3.636902] (remote_ctrl) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target remote_ctrl__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[3.644124] (remote_ctrl) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target remote_ctrl__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[3.718229] (remote_ctrl) StdoutLine: {'line': b'[ 84%] Built target remote_ctrl__rosidl_typesupport_introspection_c__pyext\n'}
+[3.729552] (-) TimerEvent: {}
+[3.770028] (remote_ctrl) StdoutLine: {'line': b'[ 90%] Built target remote_ctrl__rosidl_typesupport_fastrtps_c__pyext\n'}
+[3.771244] (remote_ctrl) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target remote_ctrl__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[3.830367] (-) TimerEvent: {}
+[3.845626] (remote_ctrl) StdoutLine: {'line': b'[ 96%] Built target remote_ctrl__rosidl_typesupport_c__pyext\n'}
+[3.930528] (-) TimerEvent: {}
+[4.036851] (-) TimerEvent: {}
+[4.134121] (remote_ctrl) StdoutLine: {'line': b'running egg_info\n'}
+[4.134464] (remote_ctrl) StdoutLine: {'line': b'writing remote_ctrl.egg-info/PKG-INFO\n'}
+[4.134829] (remote_ctrl) StdoutLine: {'line': b'writing dependency_links to remote_ctrl.egg-info/dependency_links.txt\n'}
+[4.135014] (remote_ctrl) StdoutLine: {'line': b'writing top-level names to remote_ctrl.egg-info/top_level.txt\n'}
+[4.137428] (-) TimerEvent: {}
+[4.145395] (remote_ctrl) StdoutLine: {'line': b"reading manifest file 'remote_ctrl.egg-info/SOURCES.txt'\n"}
+[4.145803] (remote_ctrl) StdoutLine: {'line': b"writing manifest file 'remote_ctrl.egg-info/SOURCES.txt'\n"}
+[4.237872] (-) TimerEvent: {}
+[4.256127] (remote_ctrl) StdoutLine: {'line': b'[ 96%] Built target ament_cmake_python_build_remote_ctrl_egg\n'}
+[4.337984] (-) TimerEvent: {}
+[4.438677] (-) TimerEvent: {}
+[4.540642] (-) TimerEvent: {}
+[4.641194] (-) TimerEvent: {}
+[4.741726] (-) TimerEvent: {}
+[4.844796] (-) TimerEvent: {}
+[4.946544] (-) TimerEvent: {}
+[5.047108] (-) TimerEvent: {}
+[5.147706] (-) TimerEvent: {}
+[5.248073] (-) TimerEvent: {}
+[5.348626] (-) TimerEvent: {}
+[5.449145] (-) TimerEvent: {}
+[5.549959] (-) TimerEvent: {}
+[5.650340] (-) TimerEvent: {}
+[5.750726] (-) TimerEvent: {}
+[5.851286] (-) TimerEvent: {}
+[5.951690] (-) TimerEvent: {}
+[6.052063] (-) TimerEvent: {}
+[6.152470] (-) TimerEvent: {}
+[6.252835] (-) TimerEvent: {}
+[6.353652] (-) TimerEvent: {}
+[6.454356] (-) TimerEvent: {}
+[6.554886] (-) TimerEvent: {}
+[6.657681] (-) TimerEvent: {}
+[6.762190] (-) TimerEvent: {}
+[6.862998] (-) TimerEvent: {}
+[6.963628] (-) TimerEvent: {}
+[7.064171] (-) TimerEvent: {}
+[7.164708] (-) TimerEvent: {}
+[7.265075] (-) TimerEvent: {}
+[7.365626] (-) TimerEvent: {}
+[7.468470] (-) TimerEvent: {}
+[7.569186] (-) TimerEvent: {}
+[7.669840] (-) TimerEvent: {}
+[7.770486] (-) TimerEvent: {}
+[7.870922] (-) TimerEvent: {}
+[7.972457] (-) TimerEvent: {}
+[8.079328] (-) TimerEvent: {}
+[8.179698] (-) TimerEvent: {}
+[8.280041] (-) TimerEvent: {}
+[8.380329] (-) TimerEvent: {}
+[8.480641] (-) TimerEvent: {}
+[8.581023] (-) TimerEvent: {}
+[8.683333] (-) TimerEvent: {}
+[8.783678] (-) TimerEvent: {}
+[8.886188] (-) TimerEvent: {}
+[8.986589] (-) TimerEvent: {}
+[9.086962] (-) TimerEvent: {}
+[9.188171] (-) TimerEvent: {}
+[9.288984] (-) TimerEvent: {}
+[9.389514] (-) TimerEvent: {}
+[9.490543] (-) TimerEvent: {}
+[9.591024] (-) TimerEvent: {}
+[9.692498] (-) TimerEvent: {}
+[9.792865] (-) TimerEvent: {}
+[9.893880] (-) TimerEvent: {}
+[9.994940] (-) TimerEvent: {}
+[10.096685] (-) TimerEvent: {}
+[10.197539] (-) TimerEvent: {}
+[10.297899] (-) TimerEvent: {}
+[10.399816] (-) TimerEvent: {}
+[10.501617] (-) TimerEvent: {}
+[10.602188] (-) TimerEvent: {}
+[10.702622] (-) TimerEvent: {}
+[10.803818] (-) TimerEvent: {}
+[10.905303] (-) TimerEvent: {}
+[11.005689] (-) TimerEvent: {}
+[11.106198] (-) TimerEvent: {}
+[11.206858] (-) TimerEvent: {}
+[11.307337] (-) TimerEvent: {}
+[11.408218] (-) TimerEvent: {}
+[11.510527] (-) TimerEvent: {}
+[11.612520] (-) TimerEvent: {}
+[11.714476] (-) TimerEvent: {}
+[11.816680] (-) TimerEvent: {}
+[11.917542] (-) TimerEvent: {}
+[12.019507] (-) TimerEvent: {}
+[12.121898] (-) TimerEvent: {}
+[12.222249] (-) TimerEvent: {}
+[12.322726] (-) TimerEvent: {}
+[12.423282] (-) TimerEvent: {}
+[12.524488] (-) TimerEvent: {}
+[12.624849] (-) TimerEvent: {}
+[12.727343] (-) TimerEvent: {}
+[12.827703] (-) TimerEvent: {}
+[12.928056] (-) TimerEvent: {}
+[13.028501] (-) TimerEvent: {}
+[13.129036] (-) TimerEvent: {}
+[13.229385] (-) TimerEvent: {}
+[13.329692] (-) TimerEvent: {}
+[13.430024] (-) TimerEvent: {}
+[13.530353] (-) TimerEvent: {}
+[13.630768] (-) TimerEvent: {}
+[13.732991] (-) TimerEvent: {}
+[13.833341] (-) TimerEvent: {}
+[13.934067] (-) TimerEvent: {}
+[14.040331] (-) TimerEvent: {}
+[14.140812] (-) TimerEvent: {}
+[14.241167] (-) TimerEvent: {}
+[14.341578] (-) TimerEvent: {}
+[14.441950] (-) TimerEvent: {}
+[14.542361] (-) TimerEvent: {}
+[14.645498] (-) TimerEvent: {}
+[14.746285] (-) TimerEvent: {}
+[14.846674] (-) TimerEvent: {}
+[14.946967] (-) TimerEvent: {}
+[15.047332] (-) TimerEvent: {}
+[15.147672] (-) TimerEvent: {}
+[15.248079] (-) TimerEvent: {}
+[15.348444] (-) TimerEvent: {}
+[15.448889] (-) TimerEvent: {}
+[15.552332] (-) TimerEvent: {}
+[15.652669] (-) TimerEvent: {}
+[15.753181] (-) TimerEvent: {}
+[15.853590] (-) TimerEvent: {}
+[15.953918] (-) TimerEvent: {}
+[16.055379] (-) TimerEvent: {}
+[16.155983] (-) TimerEvent: {}
+[16.256331] (-) TimerEvent: {}
+[16.356668] (-) TimerEvent: {}
+[16.457025] (-) TimerEvent: {}
+[16.557326] (-) TimerEvent: {}
+[16.657659] (-) TimerEvent: {}
+[16.758211] (-) TimerEvent: {}
+[16.858553] (-) TimerEvent: {}
+[16.958947] (-) TimerEvent: {}
+[17.059295] (-) TimerEvent: {}
+[17.159633] (-) TimerEvent: {}
+[17.261333] (-) TimerEvent: {}
+[17.361642] (-) TimerEvent: {}
+[17.461971] (-) TimerEvent: {}
+[17.562337] (-) TimerEvent: {}
+[17.664681] (-) TimerEvent: {}
+[17.765177] (-) TimerEvent: {}
+[17.868143] (-) TimerEvent: {}
+[17.968555] (-) TimerEvent: {}
+[18.071346] (-) TimerEvent: {}
+[18.171714] (-) TimerEvent: {}
+[18.272063] (-) TimerEvent: {}
+[18.374333] (-) TimerEvent: {}
+[18.474667] (-) TimerEvent: {}
+[18.575114] (-) TimerEvent: {}
+[18.675429] (-) TimerEvent: {}
+[18.776361] (-) TimerEvent: {}
+[18.876741] (-) TimerEvent: {}
+[18.977072] (-) TimerEvent: {}
+[19.077413] (-) TimerEvent: {}
+[19.177776] (-) TimerEvent: {}
+[19.280335] (-) TimerEvent: {}
+[19.380687] (-) TimerEvent: {}
+[19.482115] (-) TimerEvent: {}
+[19.582562] (-) TimerEvent: {}
+[19.682923] (-) TimerEvent: {}
+[19.783283] (-) TimerEvent: {}
+[19.883567] (-) TimerEvent: {}
+[19.984355] (-) TimerEvent: {}
+[20.084722] (-) TimerEvent: {}
+[20.185229] (-) TimerEvent: {}
+[20.285605] (-) TimerEvent: {}
+[20.385972] (-) TimerEvent: {}
+[20.486349] (-) TimerEvent: {}
+[20.588839] (-) TimerEvent: {}
+[20.689232] (-) TimerEvent: {}
+[20.789627] (-) TimerEvent: {}
+[20.805990] (remote_ctrl) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable joy_to_rover_node\x1b[0m\n'}
+[20.889819] (-) TimerEvent: {}
+[20.990214] (-) TimerEvent: {}
+[21.090967] (-) TimerEvent: {}
+[21.192103] (-) TimerEvent: {}
+[21.298242] (-) TimerEvent: {}
+[21.400338] (-) TimerEvent: {}
+[21.500703] (-) TimerEvent: {}
+[21.601109] (-) TimerEvent: {}
+[21.704343] (-) TimerEvent: {}
+[21.804723] (-) TimerEvent: {}
+[21.898287] (remote_ctrl) StdoutLine: {'line': b'[100%] Built target joy_to_rover_node\n'}
+[21.904945] (-) TimerEvent: {}
+[21.929476] (remote_ctrl) CommandEnded: {'returncode': 0}
+[21.933139] (remote_ctrl) JobProgress: {'identifier': 'remote_ctrl', 'progress': 'install'}
+[21.954233] (remote_ctrl) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl'], 'cwd': '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'manus'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/manus'), ('OLDPWD', '/home/manus/Rover'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '7479'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/manus/Rover/Rover_ROSRemote/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'manus'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'manus'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ManusUbuntu:@/tmp/.ICE-unix/7455,unix/ManusUbuntu:/tmp/.ICE-unix/7455'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/bf53dd94_824a_4b06_9197_93f8648d4e64'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WNM3D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.1168'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl:/opt/ros/humble')]), 'shell': False}
+[21.982751] (remote_ctrl) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[21.983341] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/ament_index/resource_index/rosidl_interfaces/remote_ctrl\n'}
+[21.983822] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl\n'}
+[21.984029] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg\n'}
+[21.984235] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/rosidl_generator_c__visibility_control.h\n'}
+[21.984455] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/rover_remote_control.h\n'}
+[21.984616] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail\n'}
+[21.984767] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__type_support.h\n'}
+[21.985044] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__struct.h\n'}
+[21.985227] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__functions.h\n'}
+[21.986312] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__functions.c\n'}
+[21.986560] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/library_path.sh\n'}
+[21.986985] (remote_ctrl) StdoutLine: {'line': b'-- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/library_path.dsv\n'}
+[21.987254] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_generator_c.so\n'}
+[21.987463] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl\n'}
+[21.987763] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg\n'}
+[21.987940] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[21.988166] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail\n'}
+[21.988464] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__rosidl_typesupport_fastrtps_c.h\n'}
+[21.988663] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_fastrtps_c.so\n'}
+[21.989038] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl\n'}
+[21.989888] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg\n'}
+[21.990115] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[21.990381] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail\n'}
+[21.990578] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__type_support.c\n'}
+[21.990951] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__rosidl_typesupport_introspection_c.h\n'}
+[21.991170] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_introspection_c.so\n'}
+[21.991423] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_c.so\n'}
+[21.991595] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl\n'}
+[21.991794] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg\n'}
+[21.991937] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[21.993643] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/rover_remote_control.hpp\n'}
+[21.994181] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail\n'}
+[21.995856] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__struct.hpp\n'}
+[21.996629] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__traits.hpp\n'}
+[21.997286] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__builder.hpp\n'}
+[21.997570] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__type_support.hpp\n'}
+[21.997851] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl\n'}
+[21.998126] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg\n'}
+[22.002519] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[22.002786] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail\n'}
+[22.002965] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[22.004555] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/dds_fastrtps\n'}
+[22.004872] (-) TimerEvent: {}
+[22.006528] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_fastrtps_cpp.so\n'}
+[22.006829] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl\n'}
+[22.007134] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg\n'}
+[22.007354] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail\n'}
+[22.007549] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__rosidl_typesupport_introspection_cpp.hpp\n'}
+[22.007736] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__type_support.cpp\n'}
+[22.007940] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_introspection_cpp.so\n'}
+[22.008103] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_cpp.so\n'}
+[22.008249] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/pythonpath.sh\n'}
+[22.008445] (remote_ctrl) StdoutLine: {'line': b'-- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/pythonpath.dsv\n'}
+[22.008610] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl-0.0.0-py3.10.egg-info\n'}
+[22.008805] (remote_ctrl) StdoutLine: {'line': b'-- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[22.008948] (remote_ctrl) StdoutLine: {'line': b'-- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[22.009091] (remote_ctrl) StdoutLine: {'line': b'-- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[22.009227] (remote_ctrl) StdoutLine: {'line': b'-- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[22.009615] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl\n'}
+[22.009805] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/remote_ctrl_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.009954] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/_remote_ctrl_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[22.010145] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/remote_ctrl_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.010326] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/msg\n'}
+[22.010514] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/msg/_rover_remote_control_s.c\n'}
+[22.010662] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/msg/_rover_remote_control.py\n'}
+[22.010812] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/msg/__init__.py\n'}
+[22.010959] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/_remote_ctrl_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[22.011103] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/remote_ctrl_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.011317] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/libremote_ctrl__rosidl_generator_py.so\n'}
+[22.011499] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/_remote_ctrl_s.ep.rosidl_typesupport_c.c\n'}
+[22.011901] (remote_ctrl) StdoutLine: {'line': b'-- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/__init__.py\n'}
+[22.093329] (remote_ctrl) StdoutLine: {'line': b"Listing '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl'...\n"}
+[22.093598] (remote_ctrl) StdoutLine: {'line': b"Compiling '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/__init__.py'...\n"}
+[22.093733] (remote_ctrl) StdoutLine: {'line': b"Listing '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/msg'...\n"}
+[22.101410] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/remote_ctrl_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.101775] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/remote_ctrl_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.103101] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/remote_ctrl_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.104440] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_generator_py.so\n'}
+[22.105330] (-) TimerEvent: {}
+[22.106378] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/msg/RoverRemoteControl.idl\n'}
+[22.106637] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/msg/RoverRemoteControl.msg\n'}
+[22.107280] (remote_ctrl) StdoutLine: {'line': b'-- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/remote_ctrl/joy_to_rover_node\n'}
+[22.113988] (remote_ctrl) StdoutLine: {'line': b'-- Set runtime path of "/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/remote_ctrl/joy_to_rover_node" to ""\n'}
+[22.114352] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/launch\n'}
+[22.114656] (remote_ctrl) StdoutLine: {'line': b'-- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/launch/rover_joy_control.launch.py\n'}
+[22.114797] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/ament_index/resource_index/package_run_dependencies/remote_ctrl\n'}
+[22.114970] (remote_ctrl) StdoutLine: {'line': b'-- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/ament_index/resource_index/parent_prefix_path/remote_ctrl\n'}
+[22.116884] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/ament_prefix_path.sh\n'}
+[22.117144] (remote_ctrl) StdoutLine: {'line': b'-- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/ament_prefix_path.dsv\n'}
+[22.117953] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/path.sh\n'}
+[22.118167] (remote_ctrl) StdoutLine: {'line': b'-- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/path.dsv\n'}
+[22.118326] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/local_setup.bash\n'}
+[22.118454] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/local_setup.sh\n'}
+[22.118576] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/local_setup.zsh\n'}
+[22.118698] (remote_ctrl) StdoutLine: {'line': b'-- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/local_setup.dsv\n'}
+[22.118825] (remote_ctrl) StdoutLine: {'line': b'-- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/package.dsv\n'}
+[22.118939] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/ament_index/resource_index/packages/remote_ctrl\n'}
+[22.119049] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_generator_cExport.cmake\n'}
+[22.119168] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_generator_cExport-noconfig.cmake\n'}
+[22.119304] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[22.119462] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[22.120751] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_introspection_cExport.cmake\n'}
+[22.122390] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[22.122598] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_cExport.cmake\n'}
+[22.122727] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[22.122849] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_generator_cppExport.cmake\n'}
+[22.122974] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[22.123104] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[22.123287] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[22.124465] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[22.124714] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_cppExport.cmake\n'}
+[22.124858] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[22.125248] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_generator_pyExport.cmake\n'}
+[22.125689] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_generator_pyExport-noconfig.cmake\n'}
+[22.126097] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/rosidl_cmake-extras.cmake\n'}
+[22.126472] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[22.126879] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[22.127506] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[22.127856] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[22.129432] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[22.129679] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[22.129822] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrlConfig.cmake\n'}
+[22.129942] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrlConfig-version.cmake\n'}
+[22.130063] (remote_ctrl) StdoutLine: {'line': b'-- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/package.xml\n'}
+[22.134157] (remote_ctrl) CommandEnded: {'returncode': 0}
+[22.195248] (remote_ctrl) JobEnded: {'identifier': 'remote_ctrl', 'rc': 0}
+[22.196372] (-) EventReactorShutdown: {}

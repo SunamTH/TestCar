@@ -1,0 +1,224 @@
+[0.017s] Invoking command in '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/manus/Rover/Rover_ROSRemote/build/remote_ctrl -- -j4 -l4
+[0.048s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.221s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.223s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.234s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.289s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.327s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[0.382s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.385s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.530s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.600s] -- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.643s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.975s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.216s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.534s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.567s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.597s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.597s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.597s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.618s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.619s] -- Configured cppcheck include dirs: 
+[1.619s] -- Configured cppcheck exclude dirs and/or files: 
+[1.621s] -- Added test 'lint_cmake' to check CMake code style
+[1.622s] -- Added test 'uncrustify' to check C / C++ code style
+[1.622s] -- Configured uncrustify additional arguments: 
+[1.624s] -- Added test 'xmllint' to check XML markup files
+[1.632s] -- Configuring done
+[1.682s] -- Generating done
+[1.699s] -- Build files have been written to: /home/manus/Rover/Rover_ROSRemote/build/remote_ctrl
+[1.741s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.760s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.765s] [  6%] Built target ament_cmake_python_copy_remote_ctrl
+[2.351s] running egg_info
+[2.351s] creating remote_ctrl.egg-info
+[2.351s] writing remote_ctrl.egg-info/PKG-INFO
+[2.353s] writing dependency_links to remote_ctrl.egg-info/dependency_links.txt
+[2.353s] writing top-level names to remote_ctrl.egg-info/top_level.txt
+[2.353s] writing manifest file 'remote_ctrl.egg-info/SOURCES.txt'
+[2.360s] reading manifest file 'remote_ctrl.egg-info/SOURCES.txt'
+[2.366s] writing manifest file 'remote_ctrl.egg-info/SOURCES.txt'
+[2.391s] [  6%] Built target remote_ctrl__cpp
+[2.414s] [  9%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.425s] [ 12%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.436s] [ 12%] Built target ament_cmake_python_build_remote_ctrl_egg
+[2.457s] [ 15%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.490s] [ 18%] [32mBuilding C object CMakeFiles/remote_ctrl__rosidl_generator_c.dir/rosidl_generator_c/remote_ctrl/msg/detail/rover_remote_control__functions.c.o[0m
+[2.601s] [ 21%] [32m[1mLinking C shared library libremote_ctrl__rosidl_generator_c.so[0m
+[2.681s] [ 21%] Built target remote_ctrl__rosidl_generator_c
+[2.697s] [ 24%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.988s] [ 27%] [32mBuilding CXX object CMakeFiles/remote_ctrl__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/remote_ctrl/msg/rover_remote_control__type_support.cpp.o[0m
+[3.056s] [ 30%] [32mBuilding CXX object CMakeFiles/remote_ctrl__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/remote_ctrl/msg/detail/rover_remote_control__type_support.cpp.o[0m
+[3.059s] [ 33%] [32mBuilding CXX object CMakeFiles/remote_ctrl__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/remote_ctrl/msg/detail/dds_fastrtps/rover_remote_control__type_support.cpp.o[0m
+[3.438s] [ 36%] [32mBuilding CXX object CMakeFiles/remote_ctrl__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/remote_ctrl/msg/detail/rover_remote_control__type_support_c.cpp.o[0m
+[3.720s] [ 39%] [32m[1mLinking CXX shared library libremote_ctrl__rosidl_typesupport_cpp.so[0m
+[3.870s] [ 39%] Built target remote_ctrl__rosidl_typesupport_cpp
+[3.904s] [ 42%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[4.084s] [ 45%] [32m[1mLinking CXX shared library libremote_ctrl__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.091s] [ 48%] [32m[1mLinking CXX shared library libremote_ctrl__rosidl_typesupport_introspection_cpp.so[0m
+[4.193s] [ 48%] Built target remote_ctrl__rosidl_typesupport_introspection_cpp
+[4.214s] [ 51%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[4.274s] [ 51%] Built target remote_ctrl__rosidl_typesupport_fastrtps_cpp
+[4.359s] [ 54%] [32m[1mLinking CXX shared library libremote_ctrl__rosidl_typesupport_fastrtps_c.so[0m
+[4.359s] [ 57%] [32mBuilding CXX object CMakeFiles/joy_to_rover_node.dir/src/joy_to_rover_node.cpp.o[0m
+[4.603s] [ 57%] Built target remote_ctrl__rosidl_typesupport_fastrtps_c
+[4.778s] [ 60%] [32mBuilding C object CMakeFiles/remote_ctrl__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/remote_ctrl/msg/detail/rover_remote_control__type_support.c.o[0m
+[4.825s] [ 63%] [32m[1mLinking C shared library libremote_ctrl__rosidl_typesupport_introspection_c.so[0m
+[4.878s] [ 63%] Built target remote_ctrl__rosidl_typesupport_introspection_c
+[4.986s] [ 66%] [32mBuilding CXX object CMakeFiles/remote_ctrl__rosidl_typesupport_c.dir/rosidl_typesupport_c/remote_ctrl/msg/rover_remote_control__type_support.cpp.o[0m
+[5.052s] [ 69%] [32m[1mLinking CXX shared library libremote_ctrl__rosidl_typesupport_c.so[0m
+[5.126s] [ 69%] Built target remote_ctrl__rosidl_typesupport_c
+[5.154s] [ 69%] Built target remote_ctrl
+[5.185s] [ 72%] [34m[1mGenerating Python code for ROS interfaces[0m
+[5.734s] [ 72%] Built target remote_ctrl__py
+[5.775s] [ 75%] [32mBuilding C object CMakeFiles/remote_ctrl__rosidl_generator_py.dir/rosidl_generator_py/remote_ctrl/msg/_rover_remote_control_s.c.o[0m
+[5.922s] [ 78%] [32m[1mLinking C shared library rosidl_generator_py/remote_ctrl/libremote_ctrl__rosidl_generator_py.so[0m
+[5.983s] [ 78%] Built target remote_ctrl__rosidl_generator_py
+[6.024s] [ 81%] [32mBuilding C object CMakeFiles/remote_ctrl__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/remote_ctrl/_remote_ctrl_s.ep.rosidl_typesupport_c.c.o[0m
+[6.025s] [ 84%] [32mBuilding C object CMakeFiles/remote_ctrl__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/remote_ctrl/_remote_ctrl_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[6.026s] [ 87%] [32mBuilding C object CMakeFiles/remote_ctrl__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/remote_ctrl/_remote_ctrl_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[6.252s] [ 90%] [32m[1mLinking C shared library rosidl_generator_py/remote_ctrl/remote_ctrl_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.264s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/remote_ctrl/remote_ctrl_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.265s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/remote_ctrl/remote_ctrl_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.343s] [ 96%] Built target remote_ctrl__rosidl_typesupport_introspection_c__pyext
+[6.363s] [ 96%] Built target remote_ctrl__rosidl_typesupport_c__pyext
+[6.375s] [ 96%] Built target remote_ctrl__rosidl_typesupport_fastrtps_c__pyext
+[16.526s] [100%] [32m[1mLinking CXX executable joy_to_rover_node[0m
+[17.205s] [100%] Built target joy_to_rover_node
+[17.224s] Invoked command in '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/manus/Rover/Rover_ROSRemote/build/remote_ctrl -- -j4 -l4
+[17.237s] Invoking command in '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/manus/Rover/Rover_ROSRemote/build/remote_ctrl
+[17.247s] -- Install configuration: ""
+[17.247s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/ament_index/resource_index/rosidl_interfaces/remote_ctrl
+[17.247s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl
+[17.247s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg
+[17.248s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/rosidl_generator_c__visibility_control.h
+[17.248s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/rover_remote_control.h
+[17.248s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail
+[17.248s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__type_support.h
+[17.248s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__struct.h
+[17.248s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__functions.h
+[17.248s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__functions.c
+[17.249s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/library_path.sh
+[17.249s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/library_path.dsv
+[17.249s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_generator_c.so
+[17.250s] -- Set runtime path of "/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_generator_c.so" to ""
+[17.250s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl
+[17.251s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg
+[17.251s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[17.251s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail
+[17.251s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__rosidl_typesupport_fastrtps_c.h
+[17.251s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_fastrtps_c.so
+[17.252s] -- Set runtime path of "/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_fastrtps_c.so" to ""
+[17.252s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl
+[17.252s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg
+[17.252s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[17.253s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail
+[17.253s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__type_support.c
+[17.253s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__rosidl_typesupport_introspection_c.h
+[17.253s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_introspection_c.so
+[17.254s] -- Set runtime path of "/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_introspection_c.so" to ""
+[17.254s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_c.so
+[17.254s] -- Set runtime path of "/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_c.so" to ""
+[17.255s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl
+[17.255s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg
+[17.255s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/rosidl_generator_cpp__visibility_control.hpp
+[17.255s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/rover_remote_control.hpp
+[17.255s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail
+[17.256s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__struct.hpp
+[17.256s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__traits.hpp
+[17.256s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__builder.hpp
+[17.256s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__type_support.hpp
+[17.257s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl
+[17.257s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg
+[17.257s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[17.257s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail
+[17.257s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__rosidl_typesupport_fastrtps_cpp.hpp
+[17.257s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/dds_fastrtps
+[17.258s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_fastrtps_cpp.so
+[17.258s] -- Set runtime path of "/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_fastrtps_cpp.so" to ""
+[17.258s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl
+[17.258s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg
+[17.258s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail
+[17.259s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__rosidl_typesupport_introspection_cpp.hpp
+[17.259s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/include/remote_ctrl/remote_ctrl/msg/detail/rover_remote_control__type_support.cpp
+[17.259s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_introspection_cpp.so
+[17.259s] -- Set runtime path of "/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_introspection_cpp.so" to ""
+[17.260s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_cpp.so
+[17.260s] -- Set runtime path of "/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_typesupport_cpp.so" to ""
+[17.260s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/pythonpath.sh
+[17.261s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/pythonpath.dsv
+[17.261s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl-0.0.0-py3.10.egg-info
+[17.261s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl-0.0.0-py3.10.egg-info/PKG-INFO
+[17.261s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl-0.0.0-py3.10.egg-info/top_level.txt
+[17.262s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl-0.0.0-py3.10.egg-info/SOURCES.txt
+[17.262s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl-0.0.0-py3.10.egg-info/dependency_links.txt
+[17.262s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl
+[17.262s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/remote_ctrl_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[17.262s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/_remote_ctrl_s.ep.rosidl_typesupport_introspection_c.c
+[17.263s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/remote_ctrl_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[17.263s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/msg
+[17.263s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/msg/_rover_remote_control_s.c
+[17.263s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/msg/_rover_remote_control.py
+[17.263s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/msg/__init__.py
+[17.264s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/_remote_ctrl_s.ep.rosidl_typesupport_fastrtps_c.c
+[17.264s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/remote_ctrl_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[17.264s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/libremote_ctrl__rosidl_generator_py.so
+[17.264s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/_remote_ctrl_s.ep.rosidl_typesupport_c.c
+[17.265s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/__init__.py
+[17.310s] Listing '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl'...
+[17.310s] Compiling '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/__init__.py'...
+[17.310s] Listing '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/msg'...
+[17.311s] Compiling '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/msg/__init__.py'...
+[17.311s] Compiling '/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/msg/_rover_remote_control.py'...
+[17.318s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/remote_ctrl_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[17.319s] -- Set runtime path of "/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/remote_ctrl_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[17.319s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/remote_ctrl_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[17.320s] -- Set runtime path of "/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/remote_ctrl_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[17.320s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/remote_ctrl_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[17.321s] -- Set runtime path of "/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/local/lib/python3.10/dist-packages/remote_ctrl/remote_ctrl_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[17.321s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_generator_py.so
+[17.322s] -- Set runtime path of "/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/libremote_ctrl__rosidl_generator_py.so" to ""
+[17.322s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/msg/RoverRemoteControl.idl
+[17.323s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/msg/RoverRemoteControl.msg
+[17.323s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/remote_ctrl/joy_to_rover_node
+[17.328s] -- Set runtime path of "/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/lib/remote_ctrl/joy_to_rover_node" to ""
+[17.329s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/ament_index/resource_index/package_run_dependencies/remote_ctrl
+[17.329s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/ament_index/resource_index/parent_prefix_path/remote_ctrl
+[17.329s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/ament_prefix_path.sh
+[17.329s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/ament_prefix_path.dsv
+[17.330s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/path.sh
+[17.330s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/environment/path.dsv
+[17.330s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/local_setup.bash
+[17.330s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/local_setup.sh
+[17.330s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/local_setup.zsh
+[17.331s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/local_setup.dsv
+[17.331s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/package.dsv
+[17.331s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/ament_index/resource_index/packages/remote_ctrl
+[17.331s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_generator_cExport.cmake
+[17.331s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_generator_cExport-noconfig.cmake
+[17.332s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_typesupport_fastrtps_cExport.cmake
+[17.332s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[17.332s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_introspection_cExport.cmake
+[17.332s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[17.333s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_cExport.cmake
+[17.333s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_cExport-noconfig.cmake
+[17.333s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_generator_cppExport.cmake
+[17.333s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_typesupport_fastrtps_cppExport.cmake
+[17.334s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[17.334s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_introspection_cppExport.cmake
+[17.334s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[17.334s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_cppExport.cmake
+[17.335s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrl__rosidl_typesupport_cppExport-noconfig.cmake
+[17.335s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_generator_pyExport.cmake
+[17.335s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/export_remote_ctrl__rosidl_generator_pyExport-noconfig.cmake
+[17.336s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/rosidl_cmake-extras.cmake
+[17.336s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/ament_cmake_export_include_directories-extras.cmake
+[17.336s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/ament_cmake_export_libraries-extras.cmake
+[17.336s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/ament_cmake_export_targets-extras.cmake
+[17.337s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[17.337s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/ament_cmake_export_dependencies-extras.cmake
+[17.337s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[17.337s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrlConfig.cmake
+[17.338s] -- Up-to-date: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/cmake/remote_ctrlConfig-version.cmake
+[17.338s] -- Installing: /home/manus/Rover/Rover_ROSRemote/install/remote_ctrl/share/remote_ctrl/package.xml
+[17.341s] Invoked command in '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/manus/Rover/Rover_ROSRemote/build/remote_ctrl

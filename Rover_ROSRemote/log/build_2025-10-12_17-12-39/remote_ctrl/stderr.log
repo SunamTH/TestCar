@@ -1,0 +1,5 @@
+[31mCMake Error at CMakeLists.txt:38 (rosidl_get_adto_dependency_targets):
+  Unknown CMake command "rosidl_get_adto_dependency_targets".
+
+[0m
+gmake: *** [Makefile:226: cmake_check_build_system] Error 1
