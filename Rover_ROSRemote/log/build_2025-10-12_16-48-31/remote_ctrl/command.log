@@ -1,6 +1,0 @@
-Invoking command in '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/manus/Rover/Rover_ROSRemote/src/remote_ctrl -DCMAKE_INSTALL_PREFIX=/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl
-Invoked command in '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/manus/Rover/Rover_ROSRemote/src/remote_ctrl -DCMAKE_INSTALL_PREFIX=/home/manus/Rover/Rover_ROSRemote/install/remote_ctrl
-Invoking command in '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/manus/Rover/Rover_ROSRemote/build/remote_ctrl -- -j4 -l4
-Invoked command in '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/manus/Rover/Rover_ROSRemote/build/remote_ctrl -- -j4 -l4
-Invoking command in '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/manus/Rover/Rover_ROSRemote/build/remote_ctrl
-Invoked command in '/home/manus/Rover/Rover_ROSRemote/build/remote_ctrl' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/manus/Rover/Rover_ROSRemote/build/remote_ctrl

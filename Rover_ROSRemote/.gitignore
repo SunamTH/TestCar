@@ -1,0 +1,19 @@
+# Ignoriere die von Colcon erstellten Hauptverzeichnisse
+/build/
+/install/
+/log/
+
+# Ignoriere Python-Artefakte
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignoriere temporäre Dateien von Editoren
+*.swp
+*~
+*.swo
+
+# Ignoriere Build-Artefakte von C++
+*.o
+*.so
+*.a

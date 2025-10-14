@@ -1,6 +1,0 @@
-{
-  "package_name": "remote_ctrl",
-  "non_idl_tuples": [
-    "/home/manus/Rover/Rover_ROSRemote/src/remote_ctrl:msg/RoverRemoteControl.msg"
-  ]
-}

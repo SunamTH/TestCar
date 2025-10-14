@@ -1,8 +1,0 @@
-setup.py
-remote_ctrl/__init__.py
-remote_ctrl.egg-info/PKG-INFO
-remote_ctrl.egg-info/SOURCES.txt
-remote_ctrl.egg-info/dependency_links.txt
-remote_ctrl.egg-info/top_level.txt
-remote_ctrl/msg/__init__.py
-remote_ctrl/msg/_rover_remote_control.py
