@@ -33,7 +33,7 @@ const int SERVO_PIN = D2;  // Platzhalter
 
 MotorActuationDC_L298PWM motor_left(MOTOR_LEFT_PIN_PWM, MOTOR_LEFT_PIN_DIR1, MOTOR_LEFT_PIN_DIR2);
 MotorActuationDC_L298PWM motor_right(MOTOR_RIGHT_PIN_PWM, MOTOR_RIGHT_PIN_DIR1, MOTOR_RIGHT_PIN_DIR2);
-ServoActuationPWM servo(SERVO_PIN, 90.0f); // Startet in Mittelstellung (90 Grad)
+ServoActuationPWM servo(SERVO_PIN, 0.0f); // Startet in Mittelstellung (0 Grad)
 
 
 // --- Vereinfachte Zustandsmaschine ---
