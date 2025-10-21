@@ -5,7 +5,7 @@
 SCRIPT_DIR=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
 
 # Setze die gewünschte ROS_DOMAIN_ID für diese Sitzung
-export ROS_DOMAIN_ID=11
+export ROS_DOMAIN_ID=17
 echo "ROS_DOMAIN_ID für diese Sitzung auf ${ROS_DOMAIN_ID} gesetzt."
 echo ""
 

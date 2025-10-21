@@ -46,6 +46,15 @@ def generate_launch_description():
         shell=True
     )
 
+    # 5. Startet die connection_WD_micROS Node aus dem 'connection_WD' Paket
+    #    Diese Node verarbeitet Nachrichten für den Watchdog.
+    connection_wd_node = Node(
+        package='connection_WD',
+        executable='connection_WD_micROS',
+        name='connection_wd_micros_node'
+    )
+
     # Fügen Sie alle Aktionen zur LaunchDescription hinzu
-    return LaunchDescription([SetEnvironmentVariable(name='ROS_DOMAIN_ID', value=desired_ros_domain_id), joy_node, joy_to_rover_node, topic_echo_process, micro_ros_agent_process])
-    #return LaunchDescription([SetEnvironmentVariable(name='ROS_DOMAIN_ID', value=desired_ros_domain_id), joy_node, joy_to_rover_node, topic_echo_process])
+    return LaunchDescription([SetEnvironmentVariable(name='ROS_DOMAIN_ID', value=desired_ros_domain_id), 
+                             joy_node, joy_to_rover_node, topic_echo_process, 
+                             connection_wd_node, micro_ros_agent_process])
