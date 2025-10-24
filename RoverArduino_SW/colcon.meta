@@ -1,0 +1,13 @@
+{
+    "names": {
+        "micro_ros_arduino": {
+            "cmake-args": [
+                "-DUCLIENT_HARD_LIVELINESS_CHECK=ON",
+                "-DUCLIENT_HARD_LIVELINESS_CHECK_TIMEOUT=3000"
+            ]
+        },
+        "test_interface_files": {
+            "skip": true
+        }
+    }
+}

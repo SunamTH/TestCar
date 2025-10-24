@@ -43,8 +43,17 @@ public:
 
     /**
      * @brief Verarbeitet anstehende ROS-Events. Muss in der Hauptschleife (loop) aufgerufen werden.
+     * @return rcl_ret_t Der Status der Operation. RCL_RET_OK bei Erfolg, andernfalls ein Fehlercode.
      */
-    void spinSome();
+    rcl_ret_t spinSome();
+
+    /**
+     * @brief Führt einen aktiven Ping zum micro-ROS Agenten durch, um die Verbindung zu prüfen.
+     * Dies ist nützlich, um einen stillen Verbindungsabbruch zu erkennen.
+     * @param timeout_ms Die maximale Zeit, die auf eine Antwort gewartet wird.
+     * @return true, wenn der Agent geantwortet hat, sonst false.
+     */
+    bool pingAgent(int timeout_ms = 200);
 
     /**
      * @brief Konfiguriert die micro-ROS Transport-Schicht für WiFi.

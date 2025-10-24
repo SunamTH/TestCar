@@ -122,10 +122,18 @@ bool MicroRosNode::init() {
     return true;
 }
 
-void MicroRosNode::spinSome() {
+rcl_ret_t MicroRosNode::spinSome() {
     // Verarbeite anstehende Events. Ein kleiner Timeout (10ms) ist effizient,
     // da der Prozessor nicht ständig pollt, sondern kurz wartet.
-    rclc_executor_spin_some(&_executor, RCL_MS_TO_NS(10));
+    // Der Rückgabewert signalisiert den Verbindungsstatus.
+    return rclc_executor_spin_some(&_executor, RCL_MS_TO_NS(10));
+}
+
+bool MicroRosNode::pingAgent(int timeout_ms) {
+    // rmw_uros_ping_agent ist die offizielle Funktion, um die Verbindung aktiv zu testen.
+    // Sie sendet einen Ping und wartet auf eine Antwort.
+    // Das zweite Argument ist die Anzahl der Versuche.
+    return rmw_uros_ping_agent(timeout_ms, 1) == RCL_RET_OK;
 }
 
 void MicroRosNode::subscriptionCallback(const void* msgin, void* context) {

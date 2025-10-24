@@ -27,6 +27,11 @@ public:
     bool connect(unsigned long timeout_ms = 15000);
 
     /**
+     * @brief Trennt die bestehende WLAN-Verbindung.
+     */
+    void disconnect();
+
+    /**
      * @brief Startet einen nicht-blockierenden Verbindungsversuch.
      * Muss regelmäßig durch `update()` in der Hauptschleife verfolgt werden.
      */

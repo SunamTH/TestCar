@@ -52,6 +52,19 @@ void WiFiManager::beginConnect() {
 }
 
 /**
+ * @brief Trennt die bestehende WLAN-Verbindung.
+ */
+void WiFiManager::disconnect() {
+    if (_connection_active) {
+        Serial.println("[WiFiManager] Trenne WLAN-Verbindung...");
+        // Der Parameter 'true' sorgt dafür, dass das WiFi-Modul auch abgeschaltet wird.
+        WiFi.disconnect(); 
+        _connection_active = false;
+        Serial.println("  [WiFiManager] WLAN-Verbindung wurde getrennt.");
+    }
+}
+
+/**
  * @brief Überwacht und verwaltet die Verbindung.
  */
 void WiFiManager::update() {
