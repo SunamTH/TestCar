@@ -30,16 +30,16 @@ void SendM7ToM4::deinit() {
 void SendM7ToM4::sendMotorActuation(float actuationLeft, float actuationRight) {
     // Ruft die Funktion "setMotorActuation" auf dem M4-Core auf.
     // Die Argumente werden automatisch übergeben.
-    RPC.call("setMotorActuation", actuationLeft, actuationRight);
+    RPC.call("receiveMotorActuation", actuationLeft, actuationRight);
 }
 
 void SendM7ToM4::sendServoCommand(float angle) {
     // Ruft die Funktion "setServoAngle" auf dem M4-Core auf.
-    RPC.call("setServoAngle", angle);
+    RPC.call("receiveServoAngle", angle);
 }
 
 void SendM7ToM4::sendH7State(RoverState currentState) {
     // Ruft die Funktion "setH7State" auf dem M4-Core auf.
     // Der enum-Wert wird als Integer übertragen.
-    RPC.call("setH7State", static_cast<int>(currentState));
+    RPC.call("receiveH7State", static_cast<int>(currentState));
 }

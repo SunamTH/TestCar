@@ -7,6 +7,7 @@
 #include "srv_interface/ServoActuationPWM.h"
 #include "motor_interface/SpeedSensor_hallABinc.h"
 #include "microROS_agent/MicroRosConnection.h"
+#include "core_com/SendM7ToM4.h"
 #include "microROS_agent/RemoteCtrlSubscriber.h"
 #include "saf/credentials.h" // Enthält WIFI_SSID, WIFI_PASSWORD, AGENT_IP, AGENT_PORT
 
@@ -45,6 +46,7 @@ private:
     SpeedSensor_hallABinc _sensor_left;
     SpeedSensor_hallABinc _sensor_right;
     MicroRosConnection _microRosConnection;
+    SendM7ToM4 _sendM7ToM4;
     RemoteCtrlSubscriber* _remoteCtrlSubscriberPtr;
 
     // --- Interne Variablen für die Zustandslogik ---

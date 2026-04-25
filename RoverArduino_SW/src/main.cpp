@@ -9,8 +9,6 @@ H7_StateMachine roverStateMachine;
  */
 void setup() {
   roverStateMachine.init();
-
-  
 }
 
 /**

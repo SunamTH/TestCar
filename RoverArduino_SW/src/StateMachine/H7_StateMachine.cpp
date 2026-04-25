@@ -42,12 +42,15 @@ H7_StateMachine::H7_StateMachine() :
 }
 
 H7_StateMachine::~H7_StateMachine() {
+    _sendM7ToM4.deinit();
     delete _remoteCtrlSubscriberPtr;
 }
 
 void H7_StateMachine::init() {
     Serial.begin(115200);
     Serial.println("--- Rover-Software startet ---");
+
+    _sendM7ToM4.init(); // M4-Core und RPC starten
     Serial.println("H7_StateMachine initialisiert. Starte Zustandsmaschine...");
 }
 
@@ -58,6 +61,7 @@ void H7_StateMachine::run_h7_statemachine() {
         Serial.print(stateToString(_lastState));
         Serial.print(" nach ");
         Serial.println(stateToString(_currentState));
+        _sendM7ToM4.sendH7State(_currentState); // Sende neuen Zustand an M4
         _lastState = _currentState;
     }
 
@@ -185,14 +189,16 @@ void H7_StateMachine::staticHandleServoCommand(float angle) {
 }
 
 void H7_StateMachine::handleMotorCommand(float speed) {
-    float actuation = speed * 0.4f;
+    float actuation = speed;
     _motor_left.setMotorActuation(actuation);
     _motor_right.setMotorActuation(actuation);
+    _sendM7ToM4.sendMotorActuation(actuation, actuation);
 }
 
 void H7_StateMachine::handleServoCommand(float angle) {
     float servo_angle = -angle;
     _servo.setDegree(servo_angle);
+    _sendM7ToM4.sendServoCommand(servo_angle);
 }
 
 const char* H7_StateMachine::stateToString(RoverState state) const {
